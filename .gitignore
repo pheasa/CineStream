@@ -6,3 +6,5 @@ coverage/
 *.log
 .env*
 !.env.example
+# macOS system files
+**/.DS_Store
